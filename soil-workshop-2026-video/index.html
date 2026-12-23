@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#000000">
+  <title>Video 01</title>
+  <style>
+    html, body { margin: 0; width: 100%; height: 100%; background: #000; overflow: hidden; }
+    video { display: block; width: 100%; height: 100%; height: 100dvh; object-fit: contain; }
+    a {
+      position: fixed; z-index: 1; top: 8px; right: 8px;
+      top: calc(8px + env(safe-area-inset-top));
+      right: calc(8px + env(safe-area-inset-right));
+      display: grid; place-items: center; width: 44px; height: 44px;
+      color: white; border-radius: 50%;
+    }
+    svg { width: 18px; height: 18px; padding: 8px; border-radius: 50%;
+          background: rgba(28,28,28,.74); border: 1px solid rgba(255,255,255,.25); }
+    a:hover svg { background: #444; }
+    a:focus-visible { outline: 2px solid white; }
+  </style>
+</head>
+<body>
+  <video controls autoplay muted playsinline preload="auto" aria-label="Video 01">
+    <source src="video.mp4" type="video/mp4">
+  </video>
+  <a href="video.mp4" download="izadxast-soil-video1.mp4" title="Download MP4" aria-label="Download MP4">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+         stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <path d="M12 3v12m-5-5 5 5 5-5M4 16v3a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-3"/>
+    </svg>
+  </a>
+</body>
+</html>
